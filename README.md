@@ -42,7 +42,7 @@ Returns pricing data formatted for LaMetric TIME devices.
 ### Prerequisites
 
 - Node.js
-- Wrangler CLI
+- Cloudflare CLI (`cf`), installed as a dev dependency
 
 ### Setup
 
